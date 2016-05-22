@@ -55,3 +55,5 @@ Open a new console window.
 $ cd stryve
 $ npm run d-app
 ```
+
+By now you should have the PHP API, Socket.IO and Stryve app up and running. Please submit any issues here - https://github.com/nicklaw5/stryve//issues.
