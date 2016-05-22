@@ -1,0 +1,57 @@
+# Stryve - Getting Started
+This document will provide guidance on how to configure the Node and PHP environment that runs Stryve. It presumes you already have NodeJS, PHP, MySQL/MariaDB and Composer installed.
+
+# Prerequisites
+- [NodeJS](http://nodejs.org/)
+- [PHP](http://php.net/)
+- [MySQL](https://www.mysql.com/downloads/) or [MariaDB](https://mariadb.org/)
+- [Composer](https://getcomposer.org/)
+
+# Instructions
+### 1. Configure the Database
+Setup and configure your MySQL/MariaDB server however you like. Below are the defaults. You can change these defaults from the `.env-example` file that can be found in the root directory of stryve-api-php.
+```
+HOST=127.0.0.1
+PORT=3306
+DATABASE=stryve_db
+USERNAME=stryve
+PASSWORD=password123
+```
+
+### 2. Configuring the API
+Open a console window (Git Bash, Terminal, etc.)
+```bash
+$ git clone https://github.com/nicklaw5/stryve-api-php.git
+$ cd stryve-api-php
+$ composer install
+$ mv .env-example .env
+$ php artisan key:generate
+$ php artisan migrate:refresh --seed
+$ php artisan serve --port=8181
+```
+Leave this console window running.
+
+### 3. Configure the Socket Server
+Open a new console window
+```bash
+$ git clone https://github.com/nicklaw5/stryve.git
+$ cd stryve
+$ npm install
+$ npm run server-dev
+```
+Leave this console window running.
+
+### 4. Run Web Client
+Open a new console window.
+```bash
+$ cd stryve
+$ npm run w-app
+```
+Leave this console window running and point your browser to http://localhost:8080/.
+
+### 5. (Optional) Run Desktop Client
+Open a new console window.
+```bash
+$ cd stryve
+$ npm run d-app
+```
