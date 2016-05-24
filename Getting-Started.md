@@ -54,7 +54,8 @@ Open a new console window.
 ```bash
 $ npm install nw -g
 $ cd stryve
+$ npm run build
 $ npm run d-app
 ```
 
-By now you should have the PHP API, Socket.IO and Stryve app up and running. Please submit any issues here - https://github.com/nicklaw5/stryve//issues.
+By now you should have the PHP API install, the Socket.IO server running, and Stryve app up and running in either you browser, or in the desktop app, or both. Please submit any issues here - https://github.com/nicklaw5/stryve/issues.
