@@ -52,6 +52,7 @@ Leave this console window running and point your browser to http://localhost:808
 ### 5. (Optional) Run Desktop Client
 Open a new console window.
 ```bash
+$ npm install nw -g
 $ cd stryve
 $ npm run d-app
 ```
