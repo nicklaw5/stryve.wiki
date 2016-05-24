@@ -24,7 +24,7 @@ Open a console window (Git Bash, Terminal, etc.)
 $ git clone https://github.com/nicklaw5/stryve-api-php.git
 $ cd stryve-api-php
 $ composer install
-$ mv .env-example .env
+$ cp .env-example .env
 $ php artisan key:generate
 $ php artisan migrate:refresh --seed
 $ php artisan serve --port=8181
