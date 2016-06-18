@@ -39,7 +39,7 @@ Open a new console window
 $ git clone https://github.com/nicklaw5/stryve.git
 $ cd stryve
 $ npm install
-$ npm run server-dev
+$ npm run prod-server   # or `npm run dev-server` to run in debug mode
 ```
 Leave this console window running.
 
