@@ -3,7 +3,7 @@ This document will provide guidance on how to configure the Node and PHP environ
 
 # Prerequisites
 - [NodeJS](http://nodejs.org/)
-- [PHP](http://php.net/) 5.6+ (Required extensions: mbstring, pdo, xml and tokenizer)
+- [PHP](http://php.net/) 5.6+ (Required extensions: mysql, mbstring, pdo, xml and tokenizer)
 - [MySQL](https://www.mysql.com/downloads/) or [MariaDB](https://mariadb.org/)
 - [Composer](https://getcomposer.org/)
 
