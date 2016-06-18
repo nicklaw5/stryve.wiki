@@ -3,9 +3,11 @@ This document will provide guidance on how to configure the Node and PHP environ
 
 # Prerequisites
 - [NodeJS](http://nodejs.org/)
-- [PHP](http://php.net/)
+- [PHP](http://php.net/) 5.6+ (Required extensions: mbstring, pdo, xml and tokenizer)
 - [MySQL](https://www.mysql.com/downloads/) or [MariaDB](https://mariadb.org/)
 - [Composer](https://getcomposer.org/)
+
+**Note:** It is recommended that you fire up a [Laravel Homestead](https://laravel.com/docs/homestead) Vagrant box for local development. However, that is out of the scope of this guide.
 
 # Instructions
 ### 1. Configure the Database
